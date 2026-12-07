@@ -493,7 +493,7 @@ class Hot3DVisualizer:
 
         # Keep a mapping to know what object has been seen, and which one has not
         object_uids = object_pose_data_provider.object_uids_with_poses
-        logging_status = {x: False for x in object_uids}
+        logging_status = dict.fromkeys(object_uids, False)
 
         for (
             object_uid,
@@ -551,7 +551,7 @@ class Hot3DVisualizer:
 
         # Keep a mapping to know what object has been seen, and which one has not
         object_uids = list(object_box2d_data_provider.object_uids)
-        logging_status = {x: False for x in object_uids}
+        logging_status = dict.fromkeys(object_uids, False)
 
         if (
             box2d_collection_with_dt is None

@@ -20,7 +20,7 @@ DOWNLOAD_STATUS_FILE: Final[str] = ".download_status.json"
 
 class DatasetDownloadStatusManager:
     def __init__(self, data_groups: List[str]):
-        self.status = {data_group: False for data_group in data_groups}
+        self.status = dict.fromkeys(data_groups, False)
 
     # Read status file from json and assign to status
     def from_json(self, json_path: str) -> None:
