@@ -101,7 +101,7 @@ def main():
     elif len(all_data_groups_list) == 1:
         args.data_types = [0]  # Download the only existing data type available
     elif "all" in args.data_types:
-        args.data_types = [i for i in range(len(all_data_groups_list))]
+        args.data_types = list(range(len(all_data_groups_list)))
 
     data_types = []
     for input_data_type in args.data_types:
