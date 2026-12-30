@@ -43,7 +43,7 @@ cd hot3d/hot3d
 pixi install
 
 # 4. (Optional) Install the third-party dependencies required for hands, by reviewing and accepting the licenses provided on the corresponding third-party repositories
-pixi run setup_hands
+pixi run setup_for_hands
 
 ```
 
